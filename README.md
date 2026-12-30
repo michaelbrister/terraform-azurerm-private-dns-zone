@@ -6,7 +6,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "private_dns_zone" {
-  source              = "../tf-module-azurerm-private-dns-zone"
+  source              = "../terraform-azurerm-private-dns-zone"
   resource_group_name = "rg-orders-dev-eus-01"
   name                = "privatelink.azurecr.io"
   workload            = "orders"

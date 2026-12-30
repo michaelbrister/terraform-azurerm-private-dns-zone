@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-private-dns-zone/test
+module github.com/michaelbrister/terraform-azurerm-private-dns-zone/test
 
 go 1.26.0
 
